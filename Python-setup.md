@@ -50,7 +50,7 @@ https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.h
 
 ## Mixed tips
 
-## keywords:  
+## keywords  
 pip = package manager works from any environment  
 Conda = package and environment  
 Spyder = IDE for python (like Rstudio) 
