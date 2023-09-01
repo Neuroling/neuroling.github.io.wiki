@@ -13,3 +13,17 @@ Data Collection Tools
 * [Gorilla](Gorilla)
 * [PsychoPy](PsychoPy)
 * [Redcap](Redcap)
+
+
+Analysis
+------
+* [EEG](EEG)
+* [Machine Learning](MachineLearning)
+* [MNE toolbox](MNE)
+* [Openvibe](openvibe)
+
+
+Reproducibility
+------
+* [BIDS](BIDS)
+* [Github](Github)
