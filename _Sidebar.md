@@ -1,4 +1,5 @@
-[Home](Home)\
+[Home](Home)
+
 [Misc Tools]()
 * [R-based web](Build-a-website-with-R-markdown)
 * [Jupyter book](Jupyter-book)
