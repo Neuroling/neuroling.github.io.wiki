@@ -1,4 +1,4 @@
-
+:toc: 
 MNE is an open-source Python toolbox for exploring, visualizing, and analyzing human neurophysiological data: MEG, EEG, sEEG, ECoG, NIRS, and more.
 
 ## MNE Report 
