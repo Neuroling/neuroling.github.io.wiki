@@ -9,4 +9,4 @@
 * [Google text-to-speech](Google-text-to-speech)
 * [Gorilla](Gorilla)
 * [PsychoPy](PsychoPy)
-* [Redcap](Redcap---setup)
+* [Redcap](Redcap)
