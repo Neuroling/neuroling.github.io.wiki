@@ -1,6 +1,6 @@
 [Home](Home)\
 [Tools]()
 * [R-based web](Build-a-website-with-R-markdown)
-* [Science Cloud](Science Cloud settings)
-* [Jupyter book](Jupyter book)
-* [Python](Python setup)
+* [Jupyter book](Jupyter-book)
+* [Science Cloud](Science-Cloud-settings)
+* [Python](Python-setup)
