@@ -1,10 +1,5 @@
 
-MNE is an open-source Python package for exploring, visualizing, and analyzing human neurophysiological data: MEG, EEG, sEEG, ECoG, NIRS, and more.
-
-## Warning 
-Be careful with assignments in python... 
-![image](https://user-images.githubusercontent.com/13642762/210753779-8db80c17-139f-42c6-b9d0-a9d21da77059.png)
-
+MNE is an open-source Python toolbox for exploring, visualizing, and analyzing human neurophysiological data: MEG, EEG, sEEG, ECoG, NIRS, and more.
 
 ## MNE Report 
 The mne.Report functions are great to generate HTML with a summary of your data, plots and even code chunks. The document is interactive, you can choose to hide or expand some images, and some of the figures (e.g., topographies with slider) are interactive.  
@@ -46,3 +41,7 @@ We want to make a report html file for each subject containing:
 
 * Example 2. MVPA in infant data. https://github.com/BayetLab/infant-EEG-MVPA-tutorial
 
+
+## Warning 
+Be careful with assignments in python... 
+![image](https://user-images.githubusercontent.com/13642762/210753779-8db80c17-139f-42c6-b9d0-a9d21da77059.png)
