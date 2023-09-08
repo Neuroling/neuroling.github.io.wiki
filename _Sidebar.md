@@ -1,4 +1,3 @@
-
 [Home](Home)
 ------
 Misc Tools
@@ -14,7 +13,6 @@ Data Collection Tools
 * [Gorilla](Gorilla)
 * [PsychoPy](PsychoPy)
 * [Redcap](Redcap)
-
 
 Analysis
 ------
