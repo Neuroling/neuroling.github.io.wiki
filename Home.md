@@ -4,4 +4,4 @@
 
 
 
-... Visit also out lab [website](https://neuroling.github.io/) 
+Lab website: [https://neuroling.github.io/](https://neuroling.github.io/) 
