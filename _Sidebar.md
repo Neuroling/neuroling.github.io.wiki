@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 [Home](Home)
 ------
 Misc Tools
