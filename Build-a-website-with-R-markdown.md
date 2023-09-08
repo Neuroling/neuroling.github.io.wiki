@@ -1,5 +1,5 @@
-- [Github pages](Github-Pages)
-- [Build a Web with R markdown](Build-a-web-in-R-markdown)
+  - [Github pages](Github-Pages)
+  - [Build a Web with R markdown](Build-a-web-in-R-markdown)
 
 
 # Github Pages 
