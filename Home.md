@@ -1,4 +1,4 @@
-**Welcome** to the Neurolinguistics **WIKI**!
+**Welcome** to our Neurolinguistics **WIKI**!
 
 This folder contains our notes on different tools we use in Neurolinguistics. Many of these guides are written for internal use and contain quick notes and links to more detailed documentation.
 
