@@ -4,9 +4,6 @@
 Misc Tools
 ------
 * [R-based web](Build-a-website-with-R-markdown)
-  - [Github pages](Github-Pages)
-  - [Build a Web with R markdown](Build-a-web-in-R-markdown)
-
 * [Jupyter book](Jupyter-book)
 * [Science Cloud](Science-Cloud-settings)
 * [Python](Python-setup)
