@@ -9,6 +9,7 @@ Misc Tools
 
 Data Collection Tools
 ------
+* [Match utility](Match-utility)
 * [Google text-to-speech](Google-text-to-speech)
 * [Gorilla](Gorilla)
 * [PsychoPy](PsychoPy)
