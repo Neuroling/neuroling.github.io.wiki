@@ -17,7 +17,7 @@ Data Collection Tools
 
 Analysis
 ------
-* [EEG](EEG background notes)
+* [EEG background notes](EEG background notes)
 * [Machine Learning](MachineLearning)
 * [MNE toolbox](MNE)
 * [Openvibe](openvibe)
