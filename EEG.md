@@ -1,9 +1,5 @@
-[[_TOC_]]
 
-
-
-
-# EEG features
+# Quick notes on EEG features
 ## Time-frequency analysis
 Here we study the changes in power at the different frequencies over time. This contrasts with a 'static' spectral analysis where we examine the spectral distribution of an entire time period (e.g., using a Fast Fourier Transform-FFT). To capture the temporal dynamics of frequencies we repeatedly perform the dot product of the EEG signal by a wavelet that is sliding/shifting overtime. This way we obtain the power distribution at each time point. Besides complex wavelet convolution, other commonly used methods are the short-time fast Fourier transform and filter-Hilbert (not covered in this section). 
 
@@ -14,14 +10,11 @@ EEGlab team provides a detailed [video lecture on EEG time-frequency analysis](h
 ### Wavelets
 A primary method for time-frequency analysis is the wavelet convolution. There are different kinds of wavelets and they have two main properties: (1) they tapper down to zero (at the beginning and the end) and (2) they integrates to zero (positive and negative parts would average out to zero). A frequently used wavelet is the Morlet wavelet, which can be created by point-wise multiplication of a Sine wave and Gaussian function (Gaussian-modulated sinusoid)
 
-
 A real-valued Morlet (convolution with EEG signal will give us *amplitude* values at each time point): 
-
 
 <img src='https://user-images.githubusercontent.com/13642762/208658414-236ae8f6-cc09-4d18-998d-e22901ed2d37.gif' height = '150px' width = '250px'> <img src='https://user-images.githubusercontent.com/13642762/208658801-befbbc18-d9d2-4735-b438-19115ea5260f.png' height = '150px' width = '250px'> <img src = 'https://user-images.githubusercontent.com/13642762/208659831-43075e06-c3a4-471a-8c6d-30dd869e0730.png' height='140px' width='250px' >
 
 A complex-valued Morlet wavelet (the result of the convolution with the EEG signal will give us a complex value for each time point, allowing to extract instantaneous *power* as well as *phase angle* information): 
-
 
 <img src='https://user-images.githubusercontent.com/13642762/208878213-6160bda5-0c51-48de-aa82-78f2976da054.gif' height='400px' width='600px'>
 
@@ -34,14 +27,9 @@ A key parameter of the Morlet that will have an impact in *temporal and spectral
 - *Width* of the wavelet or number of **cycles**: more cycles increase frequency precision (we can capture more frequency bins) and fewer cycles increases temporal precision (we can capture more data point). We can alslo use fewer cycles at lower frequenceis and gradually increase the number of cycles as frequency increases, thus having more temporal precision at lower frequencies and more frequency precision at higher frequencies. 
 - The time-frequency trade off can also be described in terms of *full-with at half-maximum*(**FWHM**) in the time and/or frequency domain. See [Cohen,2019](https://doi.org/10.1016/j.neuroimage.2019.05.048) for an article arguing about the relevance of this term. The FWHM is the distance in time between 50 % gain before the peak to 50% gain after the peak 
 
-
-
-
 <img src='https://user-images.githubusercontent.com/13642762/208679988-6fd496fc-55ba-4847-a65d-bfed329f2dc1.png' height='200px' width='300px'>
 
 <sub>Cohen 2019</sub>
-
-
 
 Illustration of wavelet convolution:
 
