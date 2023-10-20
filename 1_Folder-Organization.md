@@ -6,6 +6,7 @@ The base directory is to be kept tidy at all times. Nothing but data and outputs
 
 Recommended to add a file README.txt at each subfolder level, when needed, reporting BRIEF descriptions, exceptions, issues, etc A project folder should be self-contained. Only 'recruitment' subfolder may contain subject identifying information
 
+```
     <PROJECTNAME>
     ├── Data
     │   ├── Raw
@@ -33,3 +34,4 @@ Recommended to add a file README.txt at each subfolder level, when needed, repor
     │
     └── Misc 
         └── utilities and/or unorganized stuff mostly for your own use. 
+``` 
