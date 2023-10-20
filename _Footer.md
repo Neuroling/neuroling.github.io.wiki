@@ -1,1 +1,1 @@
-Use Pages on top to navigate through the content 
+Use `pages` on top to navigate through the content or `search` what you are looking for 
