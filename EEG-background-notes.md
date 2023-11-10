@@ -5,7 +5,7 @@ Signal can be represented in time or in frequency domains
 
 ![image](https://github.com/Neuroling/neuroling.github.io/assets/13642762/e123e611-58a5-4c3f-bf36-83091ee49f85)
 
-Our EEG signal changes over time, so we might want to examine frequencies in time windows:
+Our EEG signal changes over time, so we might want to examine frequencies using a sliding window: 
 
 ![image](https://github.com/Neuroling/neuroling.github.io/assets/13642762/d05601a3-0f2d-4af9-94b6-1f34d4f9f8e1)
 
