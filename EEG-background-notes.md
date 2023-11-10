@@ -1,5 +1,19 @@
+# Notes on EEG features
+## Recap on time and frequency domains
 
-# Quick notes on EEG features
+Signal can be represented in time or in frequency domains
+
+![image](https://github.com/Neuroling/neuroling.github.io/assets/13642762/e123e611-58a5-4c3f-bf36-83091ee49f85)
+
+Our EEG signal changes over time, so we might want to examine frequencies in time windows:
+
+![image](https://github.com/Neuroling/neuroling.github.io/assets/13642762/d05601a3-0f2d-4af9-94b6-1f34d4f9f8e1)
+
+ 
+
+
+
+
 ## Time-frequency analysis
 Here we study the changes in power at the different frequencies over time. This contrasts with a 'static' spectral analysis where we examine the spectral distribution of an entire time period (e.g., using a Fast Fourier Transform-FFT). To capture the temporal dynamics of frequencies we repeatedly perform the dot product of the EEG signal by a wavelet that is sliding/shifting overtime. This way we obtain the power distribution at each time point. Besides complex wavelet convolution, other commonly used methods are the short-time fast Fourier transform and filter-Hilbert (not covered in this section). 
 
