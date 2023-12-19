@@ -5,3 +5,12 @@ Once you are happy with your edits and have verified the rendering of the HTML i
 
 Do not forget to save and push the markdown file as well.
 NB that only "collaborators" can push changes to the website.
+
+1. Clone the repository to your system
+2. Pull the latest version
+3. Edit the markdown
+4. Render (in Rstudio: "knit") the markdown to html
+5. Verify your edits in a browser
+6. Save your changes to the markdown when satisfied
+7. Commit changes locally
+8. Push to repository
