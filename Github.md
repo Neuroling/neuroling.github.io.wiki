@@ -2,7 +2,7 @@
 Github allows version control of our scripts, backing up and sharing the code. More complex uses allow several people to work on some code (branching). 
 For basic users we can use **Github Desktop** as a GUI to manage pulls and pushes. Otherwise they can be made from command line (using Git)
 
-Basic workflow:
+Basic workflow to join an existing repository:
 - Make a user account in github
 - We **clone** a repository from **ORIGIN** (=github web: e.g. ,.github.com/yourusername/reponame) to our local machine
 - Work on our local folder edit scripts, add files etc. Then **COMMIT** (this will detect differences from your local folder to your origin). Then **PUSH** the changes to your origin (this will upload the changes in your online repo). In the website you will be able to see history of changes. 
