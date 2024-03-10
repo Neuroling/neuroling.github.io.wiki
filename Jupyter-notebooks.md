@@ -24,3 +24,4 @@ project:
   type: default
   output-dir: ..\..\Docs\Reports
 ```
+if you now do `quarto render --to html ` it will render the file as html two folders above the folder where your _quarto.yml and *.ipynb file are saved 
