@@ -7,8 +7,7 @@ This video shows how I open the jupyter notebook (.ipynb files) from the Anacond
 - package nb_conda_kernels -> you might need this package to find the kernel of your conda environment in jupyter lab
 
 
-Video coming soon...
-
+ <iframe src="https://drive.google.com/file/d/1P3XyayUL5uPItWcNkja3Nj3zscwVjo2o/preview" width="640" height="480" allow="autoplay"></iframe>
 
 ## Rendering it nicely with Quarto 
 You may want to render an html, pdf or doc version of your ipynb into another folder. 
