@@ -25,6 +25,7 @@ In research, we are frequently faced with problems. It is essential to approach 
 5. Solve the problem and report routinely - **where we should be**. 
 6. Solve the problem and say nothing - _dangerous_ the PI needs to know about problems. 
 
+Note that solutions include deciding to ask for help and approaching an appropriate source of help. You are not alone.  
 ***
 ### Values ###
 
