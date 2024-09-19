@@ -22,7 +22,7 @@ Curiosity is the essential driver of research. We value:
 * Inspiration from beyond our core research domain, as inspiration is often found at the intersection of different paths. 
 
 **Respect**  
-
+Respect is essential to our working environment and conditions.  
 * Respect for the individual.  
 * Respect for academic contributions - we recognise and value the work of all. We understand that the primary currency of academia is authorship and that decisions concerning authorship can be causes of significant friction. Academic contributions must be attributed fairly and transparently.  
 * Respect for private life - we encourage a healthy work-life balance. Flexibility and accommodation of individual needs are essential to a sustainable and productive work environment.  
