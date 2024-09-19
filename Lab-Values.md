@@ -1,13 +1,15 @@
 <This document is a work in progress, and will continually develop thanks to input from team members>
 
 ### Goals
-The Dynamics of Brain and Language Lab and Neurolinguistics Group seek to illuminate the implementation of language in the brain. A key puzzle, but not the only puzzle, is the role of the broad motor system as the substrate for linguistic processing. This line of enquiry requires an interdisciplinary approach, using methods drawn from cognitive neuroscience, experimental psychology, linguistics, psychophysics and more. We are not individually masters of everything, and we seek out complementarity of knowledge and skills so that collectively we can address bigger questions. 
+The Dynamics of Brain and Language Lab and Neurolinguistics Group seek to illuminate the implementation of language in the brain. A key puzzle, but not the only puzzle, is the role of the broad motor system as the substrate for linguistic processing. This line of enquiry requires an interdisciplinary approach, using methods drawn from cognitive neuroscience, experimental psychology, linguistics, psychophysics and more.   
+We are not individually masters of everything, and we seek out complementarity of knowledge and skills so that collectively we can address bigger questions.  
 A core part of our work is education - the lab should be an environment where we can make mistakes, where we can ask for help and where we can learn new things without fear. 
 
 ### Values ###
-As a team, we set out core values for ourselves. These develop over time and should be reviewed as necessary. A team is not static, and values evolve to reflect this. 
-These values are those that seem crucial today. They are highlighted because they are present, not because they are absent and they serve us well in working together and achieving or proximal and longer-term scientific objectives.
-We do our best to achieve our scientific goals while respecting our values. The values we share are those that enable us to create a supportive and caring environment that promotes collective success and personal fulfilment. Each of these values serves to strengthen our commitment to science, ethics and respect.
+As a team, we set out core values for ourselves. These develop over time and should be reviewed as necessary. A team is not static, and values evolve to reflect this.  
+These values are those that seem crucial today. They are highlighted because they are present, not because they are absent and they serve us well in working together and achieving or proximal and longer-term scientific objectives.  
+We do our best to achieve our scientific goals while respecting our values. The values we share are those that enable us to create a supportive and caring environment that promotes collective success and personal fulfilment.  
+Each of these values serves to strengthen our commitment to scientific rigour, ethics, fairness and mutual understanding.
 
 **Collegiality**  
 Science progresses best through collaboration and sharing. In the lab:  
