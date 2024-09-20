@@ -62,4 +62,4 @@ When all are satisfied >>
 
 * Discuss authorship at the start of a project. Revisit as contributions evolve or if new individuals begin working on the project. 
 
-* If you wish to initiate a collaboration with another group, it must be approved - it will have an impact on your resources, and consequently those of the team.
+* If you wish to initiate or pursue a collaboration with another group, it must be approved internally - it will have an impact on your resources, and consequently those of the team.
