@@ -1,4 +1,8 @@
-### Goals
+# Guidelines
+To ensure smooth collaboration, it is necessary to be consistent in the way we do certain things. 
+The requests and directives here below are stated because experience shows that they are important, and reflect issues that frequently arise. Avoiding incompatible approaches from the outset minimises difficulty and avoids conflict.
+ 
+## Goals
 Setting appropriate goals is critical to moving projects forward.
 
 Every team-member has the right to regular meetings with their PI, which we aim to have weekly. In order to manage projects, goals are set regularly, and progress against these goals will be discussed once a month, or more frequently if desired. 
@@ -14,13 +18,13 @@ Goals should be: **SMART**
 
 If goals do not meet, or do not appear to meet, these criteria, it is helpful to ask for further clarification.
  
-# General Guidelines and Expectations 
+## General Guidelines and Expectations 
 
 * **Core Hours:** Team members should be available 10h00-16h00 on their work days. Flexibility is granted _by agreement_ to accommodate caring responsibilities or other unavoidable demands.
 
 * **Working From Home:** is an integral component of a flexible working model, but we miss you in the office. Regular in-person contact is precious, and facilitates efficient and stimulating exchange of ideas. Try to be in more than out, if you can. Please be aware of University guidance and rules.
 
-# Practical 
+## Practical 
 
 * **Calendar*:* Use the outlook calendar, send and respond to invitations. Feel free to maintain your own calendar(s), but for sharing information, please use the agreed one.
 
@@ -30,7 +34,26 @@ If goals do not meet, or do not appear to meet, these criteria, it is helpful to
 
 * **Lab Identity:** There is a preferred lab graphical and visual style, all scientific communications (posters, talks) must at minimum bear the lab and host institution logos, and acknowledge funding sources. 
 
-## Avoiding some Common Sources of Friction
+### How to Write 
+A (comprehensible) paper tells a story. It does so in a highly formalised way, but it is a narrative that should have a beginning, middle and end. We each have our own voice and our own preferred way of telling stories, and academic writing can create a tension between our preferences and expectations. 
+
+When collaborating on a paper it is advantageous to follow the following steps (this is also true when writing alone, but what you do when no-one else is implicated is entirely your own business). 
+It is not expected that you produce and circulate a complete draft to your co-authors for comment before going through several iterations. The process below is strongly advised, as it is painful to drastically revise prose that you have laboured over. 
+
+**1. Discuss the narrative with your co-authors -** what exactly is the paper about? What theoretical background will you highlight (how is it relevant to the interpretation of the data?)? 
+Once the narrative is clear and agreed >>  
+**2. Write a skeleton -** outline, in minimal form, the series of points that you will make in the text. This should take the form of bullet points that each correspond to a future paragraph. Include key references at this stage. This step is often maligned and resisted but it is remarkably important. It is the framework for the paper, and if it is skipped in favour of jumping to step 3, the consequences can be costly in terms of time spent reworking text.
+Once the skeleton is clear and agreed >>  
+**3. Flesh out the skeleton -** bullet points become complete paragraphs. Circulate sections according to the sequence and schedule agreed with the co-authors. 
+You will receive feedback >>  
+**4. Take on board feedback -** modify the article according to suggestions. Ask questions when points are not clear. Keep in mind that the feedback we give one another is in line with our values and any criticism is not a criticism of the author.
+There may be several rounds of feedback.
+When all are satisfied >>
+**5. Submit your article -** be prepared for clunky interaction with submission portals.
+>>
+**6. Party!** 
+
+# Avoiding some Common Sources of Friction
 
 * Discuss authorship at the start of a project. Revisit as contributions evolve or if new individuals begin working on the project. 
 
