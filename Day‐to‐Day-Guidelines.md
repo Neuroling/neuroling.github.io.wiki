@@ -40,17 +40,22 @@ A (comprehensible) paper tells a story. It does so in a highly formalised way, b
 When collaborating on a paper it is advantageous to follow the following steps (this is also true when writing alone, but what you do when no-one else is implicated is entirely your own business). 
 It is not expected that you produce and circulate a complete draft to your co-authors for comment before going through several iterations. The process below is strongly advised, as it is painful to drastically revise prose that you have laboured over. 
 
-**1. Discuss the narrative with your co-authors -** what exactly is the paper about? What theoretical background will you highlight (how is it relevant to the interpretation of the data?)? 
-Once the narrative is clear and agreed >>  
-**2. Write a skeleton -** outline, in minimal form, the series of points that you will make in the text. This should take the form of bullet points that each correspond to a future paragraph. Include key references at this stage. This step is often maligned and resisted but it is remarkably important. It is the framework for the paper, and if it is skipped in favour of jumping to step 3, the consequences can be costly in terms of time spent reworking text.
-Once the skeleton is clear and agreed >>  
-**3. Flesh out the skeleton -** bullet points become complete paragraphs. Circulate sections according to the sequence and schedule agreed with the co-authors. 
+**1. Discuss the narrative with your co-authors -** what exactly is the paper about? What theoretical background will you highlight (how is it relevant to the interpretation of the data?)?   
+Once the narrative is clear and agreed >>    
+
+**2. Write a skeleton -** outline, in minimal form, the series of points that you will make in the text. This should take the form of bullet points that each correspond to a future paragraph. Include key references at this stage. This step is often maligned and resisted but it is remarkably important. It is the framework for the paper, and if it is skipped in favour of jumping to step 3, the consequences can be costly in terms of time spent reworking text.  
+Once the skeleton is clear and agreed >>   
+
+**3. Flesh out the skeleton -** bullet points become complete paragraphs. Circulate sections according to the sequence and schedule agreed with the co-authors.  
 You will receive feedback >>  
+
 **4. Take on board feedback -** modify the article according to suggestions. Ask questions when points are not clear. Keep in mind that the feedback we give one another is in line with our values and any criticism is not a criticism of the author.
-There may be several rounds of feedback.
+There may be several rounds of feedback.  
 When all are satisfied >>
+
 **5. Submit your article -** be prepared for clunky interaction with submission portals.
->>
+>>  
+
 **6. Party!** 
 
 # Avoiding some Common Sources of Friction
