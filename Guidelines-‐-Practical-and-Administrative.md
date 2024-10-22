@@ -30,7 +30,7 @@ If goals do not meet, or do not appear to meet, these criteria, it is helpful to
 
 ## Practical 
 
-* **Calendar*:* Use the outlook calendar, send and respond to invitations. Feel free to maintain your own calendar(s), but for sharing information, please use the agreed one.
+* **Calendar:** Use the outlook calendar, send and respond to invitations. Feel free to maintain your own calendar(s), but for sharing information, please use the agreed one.
 
 * **Referencing:** Use a reference manager and keep your reference lists in it, whenever feasible with notes (UNIGE - you have access to Endnote for free; UZH - if you want Endnote, ask, otherwise JabRef, Zotero, Mendeley an others all exist). 
 
