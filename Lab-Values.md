@@ -46,7 +46,7 @@ This implies that we:
 
 ### The Rules ### 
 Some simple rules emerge that will allow us to work according to these values. 
-In addition to these rules, there are guidelines elsewhere on how to do certain tasks.  
+In addition to these rules, there are [guidelines on administrative and practical matters elsewhere](https://github.com/Neuroling/neuroling.github.io/wiki/Day%E2%80%90to%E2%80%90Day-Guidelines), please also heed these.  
 **Try to have fun, despite the apparent constraints**  
 
 * **ANTICIPATE:** Everyone has a busy schedule. To allow for high-quality feedback to be provided, it is important to allow enough time (at least 7 days) before a deadline. 
